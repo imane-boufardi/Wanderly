@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : Wanderly
+Fichier : activity_profile.xml
+Description : Interface du profil utilisateur
+Responsable : Wiam Alaalaoui
+-->
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_marginTop="24dp">
+
+        <!-- En-tête -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                android:id="@+id/btnBack"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/ic_menu_revert"
+                android:background="@color/white"
+                app:tint="@color/navy"
+                android:contentDescription="Retour"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textColor="@color/orange"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:layout_marginStart="10dp"/>
+
+        </LinearLayout>
+
+        <!-- Titre -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mon profil"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gérez votre compte et vos préférences."
+            android:textSize="15sp"
+            android:textColor="@color/gray"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Informations du profil -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@color/cream"
+            android:padding="24dp"
+            android:layout_marginTop="24dp">
+
+            <ImageView
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:src="@drawable/ic_profile"
+                app:tint="@color/orange"
+                android:contentDescription="Photo de profil"/>
+
+            <TextView
+                android:id="@+id/txtProfileName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Voyageur Wanderly"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:gravity="center"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:id="@+id/txtProfileEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="exemple@email.com"
+                android:textSize="15sp"
+                android:textColor="@color/gray"
+                android:gravity="center"
+                android:layout_marginTop="6dp"/>
+
+        </LinearLayout>
+
+        <!-- Informations personnelles -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informations personnelles"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/edtFirstName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/first_name"
+            android:inputType="textPersonName"
+            android:background="@drawable/bg_input"
+            android:padding="15dp"/>
+
+        <EditText
+            android:id="@+id/edtLastName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/last_name"
+            android:inputType="textPersonName"
+            android:background="@drawable/bg_input"
+            android:padding="15dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edtEmail"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/bg_input"
+            android:padding="15dp"
+            android:layout_marginTop="12dp"/>
+
+        <EditText
+            android:id="@+id/edtPhone"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Numéro de téléphone"
+            android:inputType="phone"
+            android:background="@drawable/bg_input"
+            android:padding="15dp"
+            android:layout_marginTop="12dp"/>
+
+        <Button
+            android:id="@+id/btnSaveProfile"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/save_profile"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@color/orange"
+            android:layout_marginTop="20dp"/>
+
+        <!-- Préférences -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mes préférences"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy"
+            android:layout_marginTop="28dp"/>
+
+        <Switch
+            android:id="@+id/switchNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Activer les notifications"
+            android:textColor="@color/navy"
+            android:textSize="15sp"
+            android:checked="true"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Navigation -->
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnMyBookings"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/my_bookings"
+            android:textColor="@color/orange"
+            android:background="@drawable/bg_button_outline"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:layout_marginTop="20dp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/favorites"
+            android:textColor="@color/orange"
+            android:background="@drawable/bg_button_outline"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:layout_marginTop="12dp"/>
+
+        <!-- Déconnexion -->
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/logout"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@color/orange"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wanderly - Version 1.0"
+            android:textColor="@color/gray"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

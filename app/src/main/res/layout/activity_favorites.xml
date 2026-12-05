@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : Wanderly
+Fichier : activity_favorites.xml
+Description : Interface de gestion des expériences favorites
+Responsable : Wiam Alaalaoui
+-->
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- En-tête -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:layout_marginTop="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:background="@color/white"
+            app:tint="@color/navy"
+            android:contentDescription="Retour"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/orange"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+
+    <!-- Présentation -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mes favoris"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Retrouvez les expériences qui vous font rêver."
+            android:textSize="15sp"
+            android:textColor="@color/gray"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Nombre de favoris -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/cream"
+            android:padding="20dp"
+            android:layout_marginTop="24dp">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@android:drawable/btn_star_big_on"
+                app:tint="@color/orange"
+                android:contentDescription="Favoris"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Expériences sauvegardées"
+                    android:textSize="15sp"
+                    android:textColor="@color/navy"/>
+
+                <TextView
+                    android:id="@+id/txtFavoriteCount"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Votre sélection"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+
+    <!-- Liste des favoris -->
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp">
+
+        <ListView
+            android:id="@+id/listFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@color/border"
+            android:dividerHeight="1dp"/>
+
+        <!-- Liste vide -->
+
+        <LinearLayout
+            android:id="@+id/layoutEmptyFavorites"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="65dp"
+                android:layout_height="65dp"
+                android:src="@android:drawable/btn_star_big_off"
+                app:tint="@color/orange"
+                android:contentDescription="Aucun favori"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vous n'avez encore aucun favori."
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:gravity="center"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ajoutez vos expériences préférées pour les retrouver ici."
+                android:textSize="15sp"
+                android:textColor="@color/gray"
+                android:gravity="center"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+    <!-- Bouton explorer -->
+
+    <Button
+        android:id="@+id/btnExplore"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="@string/explore"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:background="@drawable/bg_button"
+        android:backgroundTint="@color/orange"
+        android:layout_margin="20dp"/>
+
+</LinearLayout>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : Wanderly
+Fichier : activity_experience_details.xml
+Description : Interface des détails d'une expérience
+Responsable : Aya Oufdou
+-->
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- En-tête -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:layout_marginTop="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:background="@color/white"
+            android:contentDescription="Retour"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/app_name"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/orange"
+            android:layout_marginStart="10dp"/>
+
+        <ImageButton
+            android:id="@+id/btnFavorite"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@android:drawable/btn_star_big_off"
+            android:background="@color/white"
+            android:contentDescription="Ajouter aux favoris"/>
+
+    </LinearLayout>
+
+    <!-- Contenu défilant -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/imgExperience"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:background="@color/cream"
+                android:scaleType="center"
+                android:contentDescription="Image de l'expérience"/>
+
+            <TextView
+                android:id="@+id/txtExperienceName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Désert d'Agafay"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:id="@+id/txtLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Marrakech, Maroc"
+                android:textSize="16sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="8dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
+
+                <TextView
+                    android:id="@+id/txtRating"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="★ 4,8/5"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange"/>
+
+                <TextView
+                    android:id="@+id/txtDuration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Durée : 4 heures"
+                    android:textSize="15sp"
+                    android:textColor="@color/gray"/>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/border"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="À propos de cette expérience"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:id="@+id/txtDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Découvrez les paysages du désert d'Agafay et profitez d'une aventure inoubliable aux portes de Marrakech."
+                android:textSize="15sp"
+                android:textColor="@color/gray"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="12dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ce qui est inclus"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:id="@+id/txtIncluded"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✓ Transport aller-retour\n✓ Guide accompagnateur\n✓ Balade à dos de chameau\n✓ Thé marocain"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:lineSpacingExtra="10dp"
+                android:layout_marginTop="12dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/programme"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:id="@+id/txtProgramme"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:lineSpacingExtra="6dp"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/traveler_reviews"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:id="@+id/txtReviews"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input"
+                android:padding="15dp"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:lineSpacingExtra="5dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Barre de réservation -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="90dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/cream"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="À partir de"
+                android:textSize="12sp"
+                android:textColor="@color/gray"/>
+
+            <TextView
+                android:id="@+id/txtPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="350 MAD"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/orange"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Par personne"
+                android:textSize="12sp"
+                android:textColor="@color/gray"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBooking"
+            android:layout_width="150dp"
+            android:layout_height="55dp"
+            android:text="@string/book_now"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@color/orange"/>
+
+    </LinearLayout>
+
+</LinearLayout>

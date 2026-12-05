@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : Wanderly
+Fichier : activity_booking.xml
+Description : Interface de réservation d'une expérience
+Responsable : Aya Oufdou
+-->
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- En-tête -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:layout_marginTop="24dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_revert"
+            android:background="@color/white"
+            android:contentDescription="Retour"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textColor="@color/orange"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_marginStart="10dp"/>
+
+    </LinearLayout>
+
+    <!-- Contenu de la réservation -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Votre réservation"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"/>
+
+            <!-- Résumé de l'expérience -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/cream"
+                android:padding="18dp"
+                android:layout_marginTop="20dp">
+
+                <TextView
+                    android:id="@+id/txtExperienceName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Désert d'Agafay"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/navy"/>
+
+                <TextView
+                    android:id="@+id/txtLocation"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Marrakech, Maroc"
+                    android:textSize="15sp"
+                    android:textColor="@color/gray"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/txtUnitPrice"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="350 MAD / personne"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange"
+                    android:layout_marginTop="10dp"/>
+
+            </LinearLayout>
+
+            <!-- Date de réservation -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date de réservation"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
+
+            <TextView
+                android:id="@+id/txtDate"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Sélectionner une date"
+                android:textColor="@color/gray"
+                android:textSize="15sp"
+                android:gravity="center_vertical"
+                android:padding="15dp"
+                android:background="@drawable/bg_input"
+                android:drawableStart="@android:drawable/ic_menu_my_calendar"
+                android:drawablePadding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:layout_marginTop="10dp"/>
+
+            <!-- Nombre de participants -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/participants"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="65dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="@drawable/bg_input"
+                android:padding="8dp"
+                android:layout_marginTop="10dp">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnMinus"
+                    android:layout_width="50dp"
+                    android:layout_height="45dp"
+                    android:text="−"
+                    android:textSize="24sp"
+                    android:textColor="@color/orange"
+                    android:background="@drawable/bg_button_outline"
+                    android:backgroundTint="@null"
+                    app:backgroundTint="@null"/>
+
+                <TextView
+                    android:id="@+id/txtParticipants"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="1"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/navy"/>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnPlus"
+                    android:layout_width="50dp"
+                    android:layout_height="45dp"
+                    android:text="+"
+                    android:textSize="24sp"
+                    android:textColor="@color/orange"
+                    android:background="@drawable/bg_button_outline"
+                    android:backgroundTint="@null"
+                    app:backgroundTint="@null"/>
+
+            </LinearLayout>
+
+            <!-- Coordonnées du client -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vos coordonnées"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
+
+            <EditText
+                android:id="@+id/edtFullName"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/full_name"
+                android:inputType="textPersonName"
+                android:textSize="15sp"
+                android:padding="15dp"
+                android:background="@drawable/bg_input"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/edtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/email"
+                android:inputType="textEmailAddress"
+                android:textSize="15sp"
+                android:padding="15dp"
+                android:background="@drawable/bg_input"
+                android:layout_marginTop="12dp"/>
+
+            <EditText
+                android:id="@+id/edtPhone"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="	@string/phone"
+                android:inputType="phone"
+                android:textSize="15sp"
+                android:padding="15dp"
+                android:background="@drawable/bg_input"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Prix total et confirmation -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/cream"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Prix total"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"/>
+
+            <TextView
+                android:id="@+id/txtTotalPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="350 MAD"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/orange"/>
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnConfirmBooking"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="@string/confirm_booking"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@color/orange"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

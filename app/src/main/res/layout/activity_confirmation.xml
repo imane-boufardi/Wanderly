@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : Wanderly
+Fichier : activity_confirmation.xml
+Description : Interface de confirmation de réservation
+Responsable : Aya Oufdou
+-->
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp"
+        android:layout_marginTop="24dp">
+
+        <!-- Logo Wanderly -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="@color/orange"/>
+
+        <!-- Confirmation -->
+
+        <ImageView
+            android:layout_width="85dp"
+            android:layout_height="85dp"
+            android:src="@drawable/baseline_check_box_24"
+            android:contentDescription="Réservation confirmée"
+            android:layout_marginTop="30dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Réservation confirmée !"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/navy"
+            android:gravity="center"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Votre prochaine aventure vous attend."
+            android:textSize="15sp"
+            android:textColor="@color/gray"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <!-- Récapitulatif de réservation -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/cream"
+            android:padding="20dp"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Référence de réservation"
+                android:textSize="14sp"
+                android:textColor="@color/gray"/>
+
+            <TextView
+                android:id="@+id/txtReference"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WDL-10245"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="@color/orange"
+                android:layout_marginTop="5dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/border"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:id="@+id/txtExperienceName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Montgolfière à Marrakech"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"/>
+
+            <TextView
+                android:id="@+id/txtLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Destination : Marrakech, Maroc"
+                android:textSize="15sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/txtDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date : 20/12/2026"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/txtParticipants"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Participants : 2 personnes"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/txtClient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Client : Nom du client"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/txtEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Email : client@email.com"
+                android:textSize="15sp"
+                android:textColor="@color/navy"
+                android:layout_marginTop="16dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/border"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Montant total -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Montant total"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/navy"/>
+
+                <TextView
+                    android:id="@+id/txtTotalPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="3000 MAD"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/orange"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Bouton mes réservations -->
+
+        <Button
+            android:id="@+id/btnMyBookings"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Voir mes réservations"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@color/orange"
+            android:layout_marginTop="25dp"/>
+
+        <!-- Bouton retour à l'accueil -->
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnHome"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Retour à l'accueil"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/orange"
+            android:background="@drawable/bg_button_outline"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:layout_marginTop="12dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

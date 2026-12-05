@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+Projet : Wanderly
+Fichier : themes.xml
+Description : Theme general de l'application
+Responsables :
+Imane Boufardi
+Aya Oufdou
+Wiam Alaalaoui
+-->
+
+<resources>
+
+    <style name="Base.Theme.Wanderlyy"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/orange_dark</item>
+
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+    </style>
+
+    <style name="Theme.Wanderlyy"
+        parent="Base.Theme.Wanderlyy" />
+
+</resources>
