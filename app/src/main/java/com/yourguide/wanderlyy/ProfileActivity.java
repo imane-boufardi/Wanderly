@@ -44,19 +44,27 @@ public class ProfileActivity extends AppCompatActivity {
         Button btnFavorites = findViewById(R.id.btnFavorites);
         Button btnLogout = findViewById(R.id.btnLogout);
 
-        // Récupération de l'adresse email
+        // Récupération de l'adresse email et du nom
 
         String emailRecu = getIntent().getStringExtra("email");
+        if (emailRecu == null || emailRecu.isEmpty()) {
+            emailRecu = SessionManager.currentUserEmail;
+        }
 
-        if (emailRecu != null) {
-
+        if (emailRecu != null && !emailRecu.isEmpty()) {
             edtEmail.setText(emailRecu);
             txtProfileEmail.setText(emailRecu);
-            txtProfileName.setText(emailRecu.split("@")[0]);
-
         } else {
-
             txtProfileEmail.setText("Email non renseigné");
+        }
+
+        if (SessionManager.currentUserName != null && !SessionManager.currentUserName.isEmpty()) {
+            txtProfileName.setText(SessionManager.currentUserName);
+            String[] parts = SessionManager.currentUserName.split(" ", 2);
+            if (parts.length > 0) edtFirstName.setText(parts[0]);
+            if (parts.length > 1) edtLastName.setText(parts[1]);
+        } else {
+            txtProfileName.setText("Utilisateur Wanderly");
         }
 
         // Modification du profil

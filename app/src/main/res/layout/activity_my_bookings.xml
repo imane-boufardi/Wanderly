@@ -3,7 +3,7 @@
 Projet : Wanderly
 Fichier : activity_my_bookings.xml
 Description : Interface de gestion des réservations
-Responsable : Wiam Alaalaoui
+Responsable : Aya Oufdou
 -->
 
 <LinearLayout
@@ -18,7 +18,7 @@ Responsable : Wiam Alaalaoui
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="72dp"
+        android:layout_height="60dp"
         android:orientation="horizontal"
         android:gravity="center_vertical"
         android:padding="12dp"
@@ -26,20 +26,19 @@ Responsable : Wiam Alaalaoui
 
         <ImageButton
             android:id="@+id/btnBack"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
             android:src="@android:drawable/ic_menu_revert"
             android:background="@color/white"
             app:tint="@color/navy"
             android:contentDescription="Retour"/>
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/app_name"
-            android:textSize="26sp"
-            android:textStyle="bold"
-            android:textColor="@color/orange"
+        <ImageView
+            android:layout_width="130dp"
+            android:layout_height="55dp"
+            android:src="@drawable/wanderly_logo"
+            android:contentDescription="Logo Wanderly"
+            android:scaleType="fitCenter"
             android:layout_marginStart="10dp"/>
 
     </LinearLayout>

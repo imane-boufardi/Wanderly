@@ -55,6 +55,19 @@ public class BookingActivity extends AppCompatActivity {
         EditText edtEmail = findViewById(R.id.edtEmail);
         EditText edtPhone = findViewById(R.id.edtPhone);
 
+        DatabaseHelper dbHelper = new DatabaseHelper(this);
+        if (SessionManager.currentUserEmail != null && !SessionManager.currentUserEmail.isEmpty()) {
+            edtEmail.setText(SessionManager.currentUserEmail);
+            String dbName = dbHelper.getNomComplet(SessionManager.currentUserEmail);
+            if (dbName != null && !dbName.isEmpty() && !dbName.equals("Voyageur Wanderly")) {
+                SessionManager.currentUserName = dbName;
+                edtFullName.setText(dbName);
+            } else if (SessionManager.currentUserName != null && !SessionManager.currentUserName.isEmpty()) {
+                edtFullName.setText(SessionManager.currentUserName);
+            }
+        }
+        dbHelper.close();
+
         // Récupération des données de l'expérience
 
         String experience = getIntent().getStringExtra("experience");

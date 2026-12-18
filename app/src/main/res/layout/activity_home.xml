@@ -16,14 +16,15 @@ Responsable : Imane Boufardi
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
-        android:layout_height="56dp"
+        android:layout_height="wrap_content"
         android:background="@color/white"
         android:layout_marginTop="24dp"/>
 
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1">
+        android:layout_weight="1"
+        android:fillViewport="true">
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -31,20 +32,21 @@ Responsable : Imane Boufardi
             android:orientation="vertical"
             android:padding="20dp">
 
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="@string/app_name"
-                android:textColor="@color/orange"
-                android:textSize="32sp"
-                android:textStyle="bold"
-                android:layout_marginTop="20dp"/>
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="95dp"
+                android:src="@drawable/wanderly_logo"
+                android:contentDescription="Logo Wanderly"
+                android:scaleType="fitCenter"
+                android:layout_gravity="start"
+                android:layout_marginTop="0dp"/>
 
             <TextView
                 android:id="@+id/txtWelcome"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Bienvenue sur Wanderly !"
+                android:fontFamily="sans-serif-black"
                 android:textColor="@color/navy"
                 android:textSize="24sp"
                 android:textStyle="bold"
@@ -54,6 +56,7 @@ Responsable : Imane Boufardi
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Votre prochaine aventure commence ici."
+                android:fontFamily="sans-serif-black"
                 android:textColor="@color/gray"
                 android:textSize="15sp"
                 android:layout_marginTop="8dp"/>
@@ -63,6 +66,7 @@ Responsable : Imane Boufardi
                 android:layout_width="match_parent"
                 android:layout_height="55dp"
                 android:text="Où souhaitez-vous aller ?"
+                android:fontFamily="sans-serif-black"
                 android:textColor="@color/gray"
                 android:background="@drawable/bg_input"
                 android:drawableStart="@android:drawable/ic_menu_search"
@@ -81,29 +85,58 @@ Responsable : Imane Boufardi
                 android:padding="16dp"
                 android:layout_marginTop="20dp">
 
-                <TextView
+                <!-- En-tête stylisé façon "DISCOVER OUR HOT DEALS!!" -->
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Explorez le monde"
-                    android:textSize="23sp"
-                    android:textStyle="bold"
-                    android:textColor="@color/navy"/>
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="EXPLOREZ LE"
+                        android:fontFamily="sans-serif-black"
+                        android:textSize="26sp"
+                        android:textColor="@color/navy"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.02"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="MONDE !!"
+                        android:fontFamily="sans-serif-black"
+                        android:textSize="26sp"
+                        android:textColor="@color/white"
+                        android:textAllCaps="true"
+                        android:letterSpacing="0.02"
+                        android:background="@drawable/bg_badge_orange"
+                        android:paddingStart="14dp"
+                        android:paddingEnd="14dp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp"
+                        android:layout_marginTop="4dp"
+                        android:rotation="-1.5"/>
+
+                </LinearLayout>
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Des expériences inoubliables vous attendent."
+                    android:fontFamily="sans-serif-black"
                     android:textColor="@color/gray"
                     android:textSize="14sp"
-                    android:layout_marginTop="8dp"/>
+                    android:layout_marginTop="12dp"/>
 
                 <ImageView
                     android:id="@+id/imgBanner"
                     android:layout_width="match_parent"
-                    android:layout_height="150dp"
-                    android:src="@android:drawable/ic_menu_gallery"
-                    android:scaleType="centerInside"
-                    android:layout_marginTop="12dp"/>
+                    android:layout_height="190dp"
+                    android:src="@drawable/banner_explorer"
+                    android:scaleType="centerCrop"
+                    android:layout_marginTop="15dp"
+                    android:contentDescription="Explorer le monde"/>
 
             </LinearLayout>
 
@@ -181,12 +214,11 @@ Responsable : Imane Boufardi
                 android:textColor="@color/navy"
                 android:layout_marginTop="24dp"/>
 
-            <ListView
-                android:id="@+id/listExperiences"
+            <LinearLayout
+                android:id="@+id/layoutExperiences"
                 android:layout_width="match_parent"
-                android:layout_height="220dp"
-                android:divider="@color/border"
-                android:dividerHeight="1dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
                 android:layout_marginTop="12dp"/>
 
         </LinearLayout>
@@ -207,46 +239,101 @@ Responsable : Imane Boufardi
         android:gravity="center_vertical"
         android:background="@color/white">
 
-        <TextView
-            android:id="@+id/navHome"
+        <LinearLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:text="@string/home"
-            android:textColor="@color/orange"
-            android:textStyle="bold"
-            android:textSize="12sp"
-            android:gravity="center"/>
+            android:orientation="vertical"
+            android:gravity="center">
 
-        <TextView
-            android:id="@+id/navFavorites"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="@string/favorites"
-            android:textColor="@color/gray"
-            android:textSize="12sp"
-            android:gravity="center"/>
+            <ImageView
+                android:id="@+id/iconHome"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/acceuil"
+                android:contentDescription="@string/home"/>
 
-        <TextView
-            android:id="@+id/navBookings"
-            android:layout_width="0dp"
-            android:layout_height="match_parent"
-            android:layout_weight="1"
-            android:text="Réservations"
-            android:textColor="@color/gray"
-            android:textSize="12sp"
-            android:gravity="center"/>
+            <TextView
+                android:id="@+id/navHome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/home"
+                android:textColor="@color/gray"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
 
-        <TextView
-            android:id="@+id/navProfile"
+        <LinearLayout
             android:layout_width="0dp"
             android:layout_height="match_parent"
             android:layout_weight="1"
-            android:text="@string/profile"
-            android:textColor="@color/gray"
-            android:textSize="12sp"
-            android:gravity="center"/>
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconFavorites"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/favoris"
+                android:contentDescription="@string/favorites"/>
+
+            <TextView
+                android:id="@+id/navFavorites"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/favorites"
+                android:textColor="@color/gray"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconBookings"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/reservations"
+                android:contentDescription="Réservations"/>
+
+            <TextView
+                android:id="@+id/navBookings"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Réservations"
+                android:textColor="@color/gray"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/iconProfile"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:src="@drawable/profill"
+                android:contentDescription="@string/profile"/>
+
+            <TextView
+                android:id="@+id/navProfile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/profile"
+                android:textColor="@color/gray"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
 
     </LinearLayout>
 

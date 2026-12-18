@@ -61,18 +61,31 @@ public class LoginActivity extends AppCompatActivity {
                         Toast.LENGTH_SHORT).show();
 
             } else {
+                DatabaseHelper dbHelper = new DatabaseHelper(LoginActivity.this);
+                boolean estConnecte = dbHelper.connecter(email, mdp);
 
-                Toast.makeText(this,
-                        "R.string.login_success",
-                        Toast.LENGTH_SHORT).show();
+                if (estConnecte) {
+                    String nomComplet = dbHelper.getNomComplet(email);
+                    dbHelper.close();
 
-                Intent intent = new Intent(LoginActivity.this,
-                        HomeActivity.class);
+                    SessionManager.currentUserEmail = email;
+                    SessionManager.currentUserName = nomComplet;
 
-                intent.putExtra("email", email);
+                    Toast.makeText(this,
+                            "Connexion réussie !",
+                            Toast.LENGTH_SHORT).show();
 
-                startActivity(intent);
-                finish();
+                    Intent intent = new Intent(LoginActivity.this,
+                            HomeActivity.class);
+                    intent.putExtra("email", email);
+                    startActivity(intent);
+                    finish();
+                } else {
+                    dbHelper.close();
+                    Toast.makeText(this,
+                            "Email ou mot de passe incorrect. Veuillez créer un compte.",
+                            Toast.LENGTH_LONG).show();
+                }
             }
         });
 

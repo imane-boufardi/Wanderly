@@ -2,7 +2,7 @@
  * Projet : Wanderly
  * Fichier : MyBookingsActivity.java
  * Description : Gestion des réservations du client
- * Responsable : Wiam Alaalaoui
+ * Responsable : Aya Oufdou
  */
 
 package com.yourguide.wanderlyy;

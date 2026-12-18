@@ -2,7 +2,7 @@
  * Projet : Wanderly
  * Fichier : RegisterActivity.java
  * Description : Gestion de l'inscription
- * Responsable : Imane Boufardi
+ * Responsable : Mohamed Nini
  */
 
 package com.yourguide.wanderlyy;
@@ -75,16 +75,28 @@ public class RegisterActivity extends AppCompatActivity {
                         Toast.LENGTH_SHORT).show();
 
             } else {
+                DatabaseHelper dbHelper = new DatabaseHelper(RegisterActivity.this);
+                long id = dbHelper.inscrire(prenom, nom, email, mdp);
+                dbHelper.close();
 
-                Toast.makeText(this,
-                        "R.string.register_success",
-                        Toast.LENGTH_SHORT).show();
+                if (id == -1) {
+                    Toast.makeText(this,
+                            "Cet e-mail est déjà utilisé",
+                            Toast.LENGTH_SHORT).show();
+                } else {
+                    Toast.makeText(this,
+                            "Inscription réussie !",
+                            Toast.LENGTH_SHORT).show();
 
-                Intent intent = new Intent(this, LoginActivity.class);
-                intent.putExtra("email", email);
-                intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
-                startActivity(intent);
-                finish();
+                    SessionManager.currentUserEmail = email;
+                    SessionManager.currentUserName = prenom + " " + nom;
+
+                    Intent intent = new Intent(this, LoginActivity.class);
+                    intent.putExtra("email", email);
+                    intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
+                    startActivity(intent);
+                    finish();
+                }
             }
         });
 

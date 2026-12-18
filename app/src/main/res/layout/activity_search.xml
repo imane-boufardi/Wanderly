@@ -8,179 +8,191 @@ Responsable : Imane Boufardi
 
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/white"
-    android:padding="20dp">
+    android:background="@color/white">
 
-    <LinearLayout
+    <ScrollView
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="20dp">
+        android:layout_height="match_parent"
+        android:fillViewport="true">
 
-        <ImageButton
-            android:id="@+id/btnBack"
-            android:layout_width="40dp"
-            android:layout_height="40dp"
-            android:src="@android:drawable/ic_menu_revert"
-            android:background="@color/white"
-            android:contentDescription="Retour"/>
-
-        <TextView
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/app_name"
-            android:textColor="@color/orange"
-            android:textSize="28sp"
-            android:textStyle="bold"
-            android:layout_marginStart="10dp"/>
+            android:orientation="vertical"
+            android:padding="20dp">
 
-    </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="20dp">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Explorez vos envies"
-        android:textSize="26sp"
-        android:textStyle="bold"
-        android:textColor="@color/navy"
-        android:layout_marginTop="24dp"/>
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@android:drawable/ic_menu_revert"
+                    android:background="@color/white"
+                    app:tint="@color/navy"
+                    android:contentDescription="Retour"/>
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Trouvez votre prochaine expérience."
-        android:textSize="15sp"
-        android:textColor="@color/gray"
-        android:layout_marginTop="8dp"/>
+                <ImageView
+                    android:layout_width="130dp"
+                    android:layout_height="65dp"
+                    android:src="@drawable/wanderly_logo"
+                    android:contentDescription="Logo Wanderly"
+                    android:scaleType="fitCenter"
+                    android:layout_marginStart="10dp"/>
 
-    <!-- Recherche par destination -->
+            </LinearLayout>
 
-    <EditText
-        android:id="@+id/edtDestination"
-        android:layout_width="match_parent"
-        android:layout_height="55dp"
-        android:hint="Rechercher une destination..."
-        android:inputType="text"
-        android:background="@drawable/bg_input"
-        android:drawableStart="@android:drawable/ic_menu_search"
-        android:drawablePadding="10dp"
-        android:padding="14dp"
-        android:textColor="@color/navy"
-        android:textSize="15sp"
-        android:layout_marginTop="20dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Explorez vos envies"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="24dp"/>
 
-    <!-- Filtre par catégorie -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Trouvez votre prochaine expérience."
+                android:textSize="15sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="8dp"/>
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Catégorie"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="@color/navy"
-        android:layout_marginTop="20dp"/>
+            <!-- Recherche par destination -->
 
-    <Spinner
-        android:id="@+id/spinnerCategory"
-        android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:background="@drawable/bg_input"
-        android:padding="10dp"
-        android:layout_marginTop="8dp"/>
+            <EditText
+                android:id="@+id/edtDestination"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Rechercher une destination..."
+                android:inputType="text"
+                android:background="@drawable/bg_input"
+                android:drawableStart="@android:drawable/ic_menu_search"
+                android:drawablePadding="10dp"
+                android:padding="14dp"
+                android:textColor="@color/navy"
+                android:textSize="15sp"
+                android:layout_marginTop="20dp"/>
 
-    <!-- Filtre par budget -->
+            <!-- Filtre par catégorie -->
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Budget maximum"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:textColor="@color/navy"
-        android:layout_marginTop="20dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Catégorie"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="20dp"/>
 
-    <TextView
-        android:id="@+id/txtBudget"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="2000 MAD"
-        android:textColor="@color/orange"
-        android:textSize="18sp"
-        android:textStyle="bold"
-        android:gravity="end"
-        android:layout_marginTop="8dp"/>
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:background="@drawable/bg_input"
+                android:padding="10dp"
+                android:layout_marginTop="8dp"/>
 
-    <SeekBar
-        android:id="@+id/seekBudget"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:max="2000"
-        android:progress="2000"
-        android:progressTint="@color/orange"
-        android:thumbTint="@color/orange"
-        android:layout_marginTop="8dp"/>
+            <!-- Filtre par budget -->
 
-    <CheckBox
-        android:id="@+id/checkAvailable"
-        android:layout_width="match_parent"
-        android:layout_height="48dp"
-        android:text="@string/available_only"
-        android:textColor="@color/navy"
-        android:textSize="14sp"
-        android:buttonTint="@color/orange"
-        android:layout_marginTop="10dp"
-        android:layout_marginBottom="10dp"/>
-    <Button
-        android:id="@+id/btnSearch"
-        android:layout_width="match_parent"
-        android:layout_height="55dp"
-        android:text="@string/search_button"
-        android:textColor="@color/white"
-        android:textSize="16sp"
-        android:textStyle="bold"
-        android:background="@drawable/bg_button"
-        android:backgroundTint="@color/orange"
-        android:layout_marginTop="20dp"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Budget maximum"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/navy"
+                android:layout_marginTop="20dp"/>
 
-    <!-- Résultats de recherche -->
+            <TextView
+                android:id="@+id/txtBudget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2000 MAD"
+                android:textColor="@color/orange"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:gravity="end"
+                android:layout_marginTop="8dp"/>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:layout_marginTop="24dp">
+            <SeekBar
+                android:id="@+id/seekBudget"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="2000"
+                android:progress="2000"
+                android:progressTint="@color/orange"
+                android:thumbTint="@color/orange"
+                android:layout_marginTop="8dp"/>
 
-        <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:text="Résultats"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:textColor="@color/navy"/>
+            <CheckBox
+                android:id="@+id/checkAvailable"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/available_only"
+                android:textColor="@color/navy"
+                android:textSize="14sp"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"/>
 
-        <TextView
-            android:id="@+id/txtResultCount"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="0 expérience"
-            android:textColor="@color/gray"
-            android:textSize="13sp"/>
+            <Button
+                android:id="@+id/btnSearch"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="@string/search_button"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:background="@drawable/bg_button"
+                android:backgroundTint="@color/orange"
+                android:layout_marginTop="20dp"/>
 
-    </LinearLayout>
+            <!-- Résultats de recherche -->
 
-    <ListView
-        android:id="@+id/listResults"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:divider="@color/border"
-        android:dividerHeight="1dp"
-        android:layout_marginTop="12dp"/>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="24dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Résultats"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/navy"/>
+
+                <TextView
+                    android:id="@+id/txtResultCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 expérience"
+                    android:textColor="@color/gray"
+                    android:textSize="13sp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutResults"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
 
 </LinearLayout>

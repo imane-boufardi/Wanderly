@@ -1,3 +1,4 @@
+
 /*
  * Projet : Wanderly
  * Fichier : ExperienceDetailsActivity.java
@@ -52,7 +53,17 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                 "Visite de Chefchaouen",
                 "Montgolfière à Marrakech",
                 "Cascades d'Ouzoud",
-                "Cours de cuisine marocaine"
+                "Cours de cuisine marocaine",
+                "Quad dans la Palmeraie",
+                "Excursion dans la vallée de l'Ourika",
+                "Découverte d'Essaouira",
+                "Visite guidée de la médina de Fès",
+                "Initiation au surf",
+                "Expérience hammam marocain",
+                "Atelier de poterie traditionnelle",
+                "Découverte d'Aït Ben Haddou",
+                "Nuit sous les étoiles dans le désert",
+                "Atelier de pâtisserie marocaine"
         };
 
         String[] destinations = {
@@ -60,6 +71,16 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                 "Chefchaouen, Maroc",
                 "Marrakech, Maroc",
                 "Azilal, Maroc",
+                "Marrakech, Maroc",
+                "Marrakech, Maroc",
+                "Ourika, Maroc",
+                "Essaouira, Maroc",
+                "Fès, Maroc",
+                "Taghazout, Maroc",
+                "Marrakech, Maroc",
+                "Safi, Maroc",
+                "Ouarzazate, Maroc",
+                "Merzouga, Maroc",
                 "Marrakech, Maroc"
         };
 
@@ -68,6 +89,16 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                 "4,9/5",
                 "4,9/5",
                 "4,7/5",
+                "4,8/5",
+                "4,8/5",
+                "4,7/5",
+                "4,8/5",
+                "4,9/5",
+                "4,8/5",
+                "4,9/5",
+                "4,7/5",
+                "4,9/5",
+                "4,9/5",
                 "4,8/5"
         };
 
@@ -76,6 +107,16 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                 "8 heures",
                 "3 heures",
                 "6 heures",
+                "3 heures",
+                "2 heures",
+                "6 heures",
+                "7 heures",
+                "3 heures",
+                "2 heures",
+                "2 heures",
+                "2 heures",
+                "8 heures",
+                "2 jours",
                 "3 heures"
         };
 
@@ -84,7 +125,17 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                 "Explorez les ruelles bleues de Chefchaouen et découvrez son patrimoine culturel.",
                 "Admirez Marrakech depuis le ciel lors d'un vol exceptionnel en montgolfière.",
                 "Découvrez les magnifiques cascades d'Ouzoud au cœur de la nature.",
-                "Apprenez à préparer des plats marocains traditionnels avec un chef local."
+                "Apprenez à préparer des plats marocains traditionnels avec un chef local.",
+                "Partez à l'aventure en quad et explorez les paysages de la Palmeraie de Marrakech.",
+                "Découvrez les villages berbères et les paysages naturels de la vallée de l'Ourika.",
+                "Explorez Essaouira, sa médina, son port et ses magnifiques plages.",
+                "Partez à la découverte de la médina de Fès et de son riche patrimoine historique.",
+                "Découvrez les sensations du surf sur les vagues de Taghazout avec un moniteur.",
+                "Profitez d'un moment de détente avec une expérience traditionnelle de hammam marocain.",
+                "Découvrez l'artisanat marocain et apprenez les bases de la poterie traditionnelle.",
+                "Visitez le célèbre village fortifié d'Aït Ben Haddou et son architecture traditionnelle.",
+                "Vivez une expérience unique dans le désert de Merzouga avec une nuit sous les étoiles.",
+                "Apprenez à préparer des pâtisseries marocaines traditionnelles avec un spécialiste."
         };
 
         String[] inclus = {
@@ -96,17 +147,55 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
 
                 "✓ Transport aller-retour\n✓ Guide accompagnateur\n✓ Randonnée",
 
-                "✓ Ingrédients\n✓ Chef accompagnateur\n✓ Matériel de cuisine\n✓ Dégustation"
+                "✓ Ingrédients\n✓ Chef accompagnateur\n✓ Matériel de cuisine\n✓ Dégustation",
+
+                "✓ Quad\n✓ Casque de protection\n✓ Accompagnateur\n✓ Briefing de sécurité",
+
+                "✓ Transport aller-retour\n✓ Guide local\n✓ Découverte des villages berbères\n✓ Pause déjeuner",
+
+                "✓ Transport aller-retour\n✓ Guide touristique\n✓ Visite de la médina\n✓ Découverte du port",
+
+                "✓ Guide touristique\n✓ Visite de la médina\n✓ Découverte des monuments historiques",
+
+                "✓ Planche de surf\n✓ Combinaison\n✓ Moniteur\n✓ Initiation pratique",
+
+                "✓ Accès au hammam\n✓ Savon noir\n✓ Gommage traditionnel\n✓ Serviettes",
+
+                "✓ Matériel de poterie\n✓ Encadrement par un artisan\n✓ Initiation pratique",
+
+                "✓ Transport aller-retour\n✓ Guide accompagnateur\n✓ Visite du ksar\n✓ Découverte du patrimoine",
+
+                "✓ Transport\n✓ Hébergement dans le désert\n✓ Dîner traditionnel\n✓ Petit-déjeuner",
+
+                "✓ Ingrédients\n✓ Chef accompagnateur\n✓ Matériel de pâtisserie\n✓ Dégustation"
         };
 
-        int[] prix = {350, 450, 1500, 300, 400};
+        int[] prix = {
+                350, 450, 1500, 300, 400,
+                450, 250, 350, 200, 300,
+                350, 180, 650, 1800, 300
+        };
+
         int[] images = {
                 R.drawable.agafay,
                 R.drawable.chefchaouen,
                 R.drawable.mongolfiere,
                 R.drawable.cascade_ouzoud,
-                R.drawable.cuisine_marocaine
+                R.drawable.cuisine_marocaine,
+
+                R.drawable.quad_palmeraie,
+                R.drawable.vallee_ourika,
+                R.drawable.essaouira,
+                R.drawable.medina_fes,
+                R.drawable.surf_taghazout,
+
+                R.drawable.hammam_marocain,
+                R.drawable.poterie_safi,
+                R.drawable.ait_ben_haddou,
+                R.drawable.desert_merzouga,
+                R.drawable.patisserie_marocaine
         };
+
         String[] programmes = {
                 "1. Départ de Marrakech\n"
                         + "2. Découverte du désert d'Agafay\n"
@@ -131,18 +220,75 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                 "1. Découverte des ingrédients\n"
                         + "2. Préparation des plats marocains\n"
                         + "3. Atelier de cuisine\n"
-                        + "4. Dégustation"
+                        + "4. Dégustation",
+
+                "1. Accueil à la Palmeraie\n"
+                        + "2. Présentation du quad et consignes de sécurité\n"
+                        + "3. Départ pour la balade\n"
+                        + "4. Retour au point de départ",
+
+                "1. Départ vers la vallée de l'Ourika\n"
+                        + "2. Découverte des villages berbères\n"
+                        + "3. Randonnée dans la vallée\n"
+                        + "4. Pause déjeuner",
+
+                "1. Départ vers Essaouira\n"
+                        + "2. Visite de la médina\n"
+                        + "3. Découverte du port\n"
+                        + "4. Temps libre sur la plage",
+
+                "1. Rencontre avec le guide\n"
+                        + "2. Découverte de la médina\n"
+                        + "3. Visite des monuments historiques\n"
+                        + "4. Découverte de l'artisanat local",
+
+                "1. Accueil à Taghazout\n"
+                        + "2. Présentation du matériel\n"
+                        + "3. Initiation aux techniques de surf\n"
+                        + "4. Première séance dans l'eau",
+
+                "1. Accueil au hammam\n"
+                        + "2. Préparation et détente\n"
+                        + "3. Gommage au savon noir\n"
+                        + "4. Moment de relaxation",
+
+                "1. Accueil dans l'atelier\n"
+                        + "2. Présentation de la poterie\n"
+                        + "3. Création d'un objet en argile\n"
+                        + "4. Finitions",
+
+                "1. Départ vers Aït Ben Haddou\n"
+                        + "2. Découverte du ksar\n"
+                        + "3. Visite guidée du village\n"
+                        + "4. Découverte des paysages",
+
+                "1. Arrivée à Merzouga\n"
+                        + "2. Découverte du désert\n"
+                        + "3. Dîner traditionnel\n"
+                        + "4. Nuit sous les étoiles",
+
+                "1. Accueil dans l'atelier\n"
+                        + "2. Présentation des ingrédients\n"
+                        + "3. Préparation des pâtisseries\n"
+                        + "4. Cuisson et dégustation"
         };
+
         String[] avis = {
                 "★★★★★ Sarah\nUne expérience magnifique dans le désert !",
-
                 "★★★★★ Adam\nUne ville magnifique et un excellent guide.",
-
                 "★★★★★ Lina\nUne vue incroyable au lever du soleil.",
-
                 "★★★★☆ Yasmine\nUne très belle journée en pleine nature.",
-
-                "★★★★★ Sofia\nUn atelier convivial et des plats délicieux."
+                "★★★★★ Sofia\nUn atelier convivial et des plats délicieux.",
+                "★★★★★ Amine\nUne balade en quad pleine de sensations !",
+                "★★★★☆ Salma\nUne magnifique découverte de la nature.",
+                "★★★★★ Youssef\nUne ville charmante et une belle ambiance.",
+                "★★★★★ Sara\nUne visite très intéressante de la médina.",
+                "★★★★★ Adam\nUne excellente initiation au surf.",
+                "★★★★★ Lina\nUn vrai moment de détente.",
+                "★★★★☆ Mariam\nUne activité créative et très agréable.",
+                "★★★★★ Hamza\nUn site historique impressionnant.",
+                "★★★★★ Sofia\nUne nuit magique dans le désert.",
+                "★★★★★ Aya\nUn atelier gourmand et convivial."
         };
 
         // Vérification de la position
@@ -171,8 +317,6 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
         btnBack.setOnClickListener(v -> {
             finish();
         });
-
-        // Gestion des favoris
 
         // Gestion des favoris
 
@@ -210,8 +354,6 @@ public class ExperienceDetailsActivity extends AppCompatActivity {
                         Toast.LENGTH_SHORT).show();
             }
         });
-
-        // Bouton de réservation
 
         // Bouton de réservation
 

@@ -3,7 +3,7 @@
 Projet : Wanderly
 Fichier : activity_register.xml
 Description : Interface d'inscription
-Responsable : Imane Boufardi
+Responsable : Mohamed Nini
 -->
 
 <ScrollView
@@ -20,19 +20,15 @@ Responsable : Imane Boufardi
         android:gravity="center_horizontal"
         android:padding="24dp">
 
-        <ImageView
-            android:layout_width="70dp"
-            android:layout_height="70dp"
-            android:src="@android:drawable/ic_menu_compass"
-            android:layout_marginTop="25dp"/>
+        <!-- Logo Wanderly -->
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="@string/app_name"
-            android:textSize="34sp"
-            android:textStyle="bold"
-            android:textColor="@color/orange"/>
+        <ImageView
+            android:layout_width="220dp"
+            android:layout_height="150dp"
+            android:src="@drawable/wanderly_logo"
+            android:contentDescription="Logo Wanderly"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="20dp"/>
 
         <TextView
             android:layout_width="match_parent"
@@ -112,7 +108,6 @@ Responsable : Imane Boufardi
             android:layout_height="wrap_content"
             android:text="J'accepte les conditions d'utilisation"
             android:textSize="13sp"
-            android:buttonTint="@color/orange"
             android:layout_marginTop="12dp"/>
 
         <Button

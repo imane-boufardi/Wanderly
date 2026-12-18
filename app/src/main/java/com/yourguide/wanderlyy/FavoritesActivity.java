@@ -50,18 +50,31 @@ public class FavoritesActivity extends AppCompatActivity {
                 "Visite de Chefchaouen",
                 "Montgolfière à Marrakech",
                 "Cascades d'Ouzoud",
-                "Cours de cuisine marocaine"
+                "Cours de cuisine marocaine",
+                "Quad dans la Palmeraie",
+                "Excursion dans la vallée de l'Ourika",
+                "Découverte d'Essaouira",
+                "Visite guidée de la médina de Fès",
+                "Initiation au surf",
+                "Expérience hammam marocain",
+                "Atelier de poterie traditionnelle",
+                "Découverte d'Aït Ben Haddou",
+                "Nuit sous les étoiles dans le désert",
+                "Atelier de pâtisserie marocaine"
         };
 
-        int[] prix = {350, 450, 1500, 300, 400};
+        int[] prix = {
+                350, 450, 1500, 300, 400,
+                450, 250, 350, 200, 300,
+                350, 180, 650, 1800, 300
+        };
 
         ArrayList<String> favoris = new ArrayList<>();
         ArrayList<Integer> positions = new ArrayList<>();
 
         // Favoris temporaires
 
-        positions.add(0);
-        positions.add(2);
+        positions.addAll(favorisEnregistres);
 
         for (int i : positions) {
 
@@ -110,6 +123,7 @@ public class FavoritesActivity extends AppCompatActivity {
                                 } else {
 
                                     favoris.remove(position);
+                                    favorisEnregistres.remove(positions.get(position));
                                     positions.remove(position);
 
                                     adapter.notifyDataSetChanged();

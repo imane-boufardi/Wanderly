@@ -37,7 +37,7 @@ Responsable : Aya Oufdou
         <ImageView
             android:layout_width="85dp"
             android:layout_height="85dp"
-            android:src="@drawable/baseline_check_box_24"
+            android:src="@drawable/ic_confirmation"
             android:contentDescription="Réservation confirmée"
             android:layout_marginTop="30dp"/>
 
@@ -183,7 +183,35 @@ Responsable : Aya Oufdou
 
             </LinearLayout>
 
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/border"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- QR Code -->
+            <ImageView
+                android:id="@+id/imgQrCode"
+                android:layout_width="160dp"
+                android:layout_height="160dp"
+                android:layout_gravity="center"
+                android:contentDescription="QR Code de confirmation"/>
+
         </LinearLayout>
+
+        <!-- Bouton exporter PDF -->
+        <Button
+            android:id="@+id/btnExportPdf"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Exporter la confirmation en PDF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button"
+            android:backgroundTint="@color/navy"
+            android:layout_marginTop="20dp"/>
 
         <!-- Bouton mes réservations -->
 
@@ -197,7 +225,7 @@ Responsable : Aya Oufdou
             android:textColor="@color/white"
             android:background="@drawable/bg_button"
             android:backgroundTint="@color/orange"
-            android:layout_marginTop="25dp"/>
+            android:layout_marginTop="15dp"/>
 
         <!-- Bouton retour à l'accueil -->
 
